@@ -18,7 +18,7 @@ title: proggy — markdown checklist progress reports
   </div>
   <div class="feature">
     <h3>Single binary</h3>
-    <p>Written in Go. No runtime, no dependencies. Install via Homebrew, Scoop, or <code>go install</code>.</p>
+    <p>Written in Go. No runtime, no dependencies. Install with <code>go install</code>.</p>
   </div>
 </div>
 
@@ -61,19 +61,6 @@ proggy expects `##` headings for sections and `- [x]` / `- [ ]` checkboxes for i
 
 ## Install
 
-### Homebrew (macOS / Linux)
-
-```sh
-brew install nickglenn/tap/proggy
-```
-
-### Scoop (Windows)
-
-```powershell
-scoop bucket add nickglenn https://github.com/nickglenn/scoop-bucket
-scoop install proggy
-```
-
 ### Go
 
 ```sh
@@ -86,12 +73,4 @@ go install github.com/nickglenn/proggy@latest
 git clone https://github.com/nickglenn/proggy.git
 cd proggy
 go build -o proggy .
-```
-
-### Debian / Ubuntu
-
-Download the `.deb` from the [latest release](https://github.com/nickglenn/proggy/releases) and install:
-
-```sh
-sudo dpkg -i proggy_*.deb
 ```
